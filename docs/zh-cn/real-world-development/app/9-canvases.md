@@ -1,6 +1,6 @@
 ---
 title: "第 9 课 - 探索并创建画布"
-description: "使用现有的 Database Explorer 画布，再创建并审查由存储库支持的分类画布。"
+description: "检查画布是否可用，使用 Database Explorer，并创建和审查由存储库支持的分类画布。"
 authors:
   - geektrainer
 lastUpdated: 2026-09-17
